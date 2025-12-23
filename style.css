@@ -1,0 +1,290 @@
+body {
+
+    /* first lesson*/
+
+    background-color: #eeeeee;
+
+}
+
+header {
+
+    /* first lesson*/
+
+    background-color: brown;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+
+    /* first lesson*/
+
+    background-color: aquamarine;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#intro {
+
+    /* first lesson*/
+
+    background-color: lightpink;
+
+    /*second lesson*/
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    /*third lesson*/
+
+    text-align: center;
+
+}
+
+.main-section-content h2 {
+
+    /* first lesson*/
+
+    background-color: darkblue;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 50px;
+
+}
+
+header,
+nav,
+#intro,
+#main-section-content,
+#bestsellers,
+footer {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header,
+nav,
+#main-section,
+#bestsellers,
+footer {
+    border-radius: 10px;
+}
+
+h1 {
+    color: white;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 30px;
+}
+
+h2,
+p {
+    color: #333333;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+}
+
+tr :last-child {
+    background-color: red;
+
+}
+
+span {
+    color: rgb(255, 251, 0);
+}
+
+footer {
+
+    color: rgb(4, 196, 255);
+}
+
+.teacher-info {
+    border-radius: 5px;
+    margin: 10px;
+    width: 400px;
+    box-shadow: 6px 0px 21px -3px grey;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+button {
+    background-color: rgb(139, 0, 0);
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+ul {
+    list-style: none;
+}
+
+li a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+li a:hover {
+    color: orange;
+}
+
+p {
+    font-size: 18px;
+}
+
+h3 {
+
+    font-size: 20px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    text-decoration: underline;
+
+}
+
+/*third lesson*/
+
+nav li {
+
+    margin: 10px;
+
+    padding: 5px;
+
+    border: 1px solid;
+
+    border-radius: 5px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+}
+
+.teacher-info div:last-child {
+
+    margin-left: 50px;
+
+}
+
+.main-section-content {
+
+    padding: 20px;
+
+}
+
+table {
+
+    margin: auto;
+
+}
+
+th,
+
+td {
+
+    padding: 10px;
+
+}
+
+footer {
+
+    padding: 20px;
+
+}
+
+#bestsellers h2 {
+
+    padding: 20px;
+
+}
+
+#videos div {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+#teachers {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+ol li {
+
+    margin-bottom: 20px;
+
+}
+
+nav ul {
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+
+header {
+    grid-area: header;
+}
+
+nav {
+    grid-area: nav;
+}
+
+#intro {
+    grid-area: intro;
+}
+
+#main-section {
+    grid-area: main;
+}
+
+#bestsellers {
+    grid-area: best sellers;
+}
+
+footer {
+    grid-area: footer;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    grid-template-areas:
+        'header header header'
+        'nav nav nav'
+        'intro intro intro'
+        'main main main'
+        'bestsellers bestsellers bestsellers'
+        'footer footer footer';
+}
+
+#book-review p #book-review h3 {
+    position: relative;
+    left: 40%;
+    width: 400px;
+}
